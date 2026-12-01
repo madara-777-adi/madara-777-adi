@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="560" height="230" rx="16"/></clipPath>
+    <style>
+      .t{font:700 20px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#f8fafc}
+      .s{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#94a3b8}
+      .d{font:400 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+      .c{font:600 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#7dd3fc;text-anchor:middle}
+      .b{font:600 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#4ade80;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="559" height="229" rx="16" fill="#0f172a" stroke="#334155"/>
+  <rect width="560" height="5" fill="url(#g)" clip-path="url(#c)"/>
+  <text x="28" y="46" class="t">NexusSpace</text>
+  <text x="28" y="68" class="s">AI-powered learning platform</text>
+  <rect x="474" y="26" width="58" height="24" rx="12" fill="#052e16" stroke="#166534"/>
+  <text x="503" y="42" class="b">● Live</text>
+  <text x="28" y="102" class="d">Generates a full curriculum on demand: units, chapters, lessons,</text>
+  <text x="28" y="122" class="d">quizzes and flashcards. Each tier is created only when opened</text>
+  <text x="28" y="142" class="d">and cached. LLM output from 3 providers is validated with Zod.</text>
+  <text x="28" y="162" class="d">40+ endpoints secured: rate limiting, OAuth 2.0, token rotation.</text>
+  <rect x="28" y="184" width="73" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="64.5" y="201" class="c">Node.js</text>
+  <rect x="109" y="184" width="73" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="145.5" y="201" class="c">Express</text>
+  <rect x="190" y="184" width="94" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="237" y="201" class="c">TypeScript</text>
+  <rect x="292" y="184" width="73" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="328.5" y="201" class="c">MongoDB</text>
+  <rect x="373" y="184" width="45" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="395.5" y="201" class="c">Zod</text>
+</svg>
