@@ -28,21 +28,29 @@ Full Stack Developer with 6 months of production experience, backend-focused. I'
 
 ### Projects
 
-<div align="center">
+<p align="center">
+  <a href="https://nexusspace.tech"><img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/nexusspace.svg" alt="NexusSpace" width="48%" /></a>
+  <a href="https://github.com/madara-777-adi/devPilot-master"><img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/devpilot.svg" alt="DevPilot" width="48%" /></a>
+</p>
 
-<a href="https://nexusspace.tech">
-  <img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/nexusspace.svg" alt="NexusSpace" width="560" />
-</a>
-<br/><br/>
-<img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/nexusclip.svg" alt="Nexus Clip" width="560" />
-<br/><br/>
-<a href="https://github.com/madara-777-adi/devPilot-master">
-  <img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/devpilot.svg" alt="DevPilot" width="560" />
-</a>
+<p align="center">
+  <a href="https://github.com/madara-777-adi/nexus-clip"><img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/nexusclip.svg" alt="Nexus Clip" width="48%" /></a>
+  <a href="https://employee-management-system-ashen-omega.vercel.app"><img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/ems.svg" alt="Employee Management System" width="48%" /></a>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/madara-777-adi/TaskFlow"><img src="https://raw.githubusercontent.com/madara-777-adi/madara-777-adi/main/assets/taskflow.svg" alt="TaskFlow" width="48%" /></a>
+</p>
 
-### Tech Stack
+#### What these projects show
+
+| Project | What it proves |
+|:--|:--|
+| **NexusSpace** | Building a reliable LLM product: multi-provider calls, validated output, caching, secure auth |
+| **DevPilot** | Java and Spring Boot depth: OAuth2, async indexing, RAG, streaming responses |
+| **Nexus Clip** | Python backend craft: async FastAPI, Redis sessions, WebSockets, security hardening |
+| **Employee Management System** | Authorization done properly: roles, data scoping, approval rules, 28 tests, deployed |
+| **TaskFlow** | The MERN fundamentals: JWT auth, protected routes, per-user ownership, REST API |
 
 **Languages**<br/>
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
