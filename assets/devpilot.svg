@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f472b6"/><stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="560" height="230" rx="16"/></clipPath>
+    <style>
+      .t{font:700 20px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#f8fafc}
+      .s{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#94a3b8}
+      .d{font:400 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+      .c{font:600 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#f9a8d4;text-anchor:middle}
+      .b{font:600 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#7dd3fc;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="559" height="229" rx="16" fill="#0f172a" stroke="#334155"/>
+  <rect width="560" height="5" fill="url(#g)" clip-path="url(#c)"/>
+  <text x="28" y="46" class="t">DevPilot</text>
+  <text x="28" y="68" class="s">AI codebase chat (RAG) backend</text>
+  <rect x="468" y="26" width="64" height="24" rx="12" fill="#082f49" stroke="#075985"/>
+  <text x="500" y="42" class="b">Source</text>
+  <text x="28" y="102" class="d">Sign in with GitHub, sync your repos and ask questions about</text>
+  <text x="28" y="122" class="d">your code. An async pipeline chunks files and stores embeddings</text>
+  <text x="28" y="142" class="d">in pgvector. Answers stream over SSE with file citations.</text>
+  <text x="28" y="162" class="d">Per-user data scoping and encrypted GitHub tokens.</text>
+  <rect x="28" y="184" width="73" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="64.5" y="201" class="c">Java 21</text>
+  <rect x="109" y="184" width="101" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="159.5" y="201" class="c">Spring Boot</text>
+  <rect x="218" y="184" width="87" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="261.5" y="201" class="c">Spring AI</text>
+  <rect x="313" y="184" width="94" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="360" y="201" class="c">PostgreSQL</text>
+  <rect x="415" y="184" width="80" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="455" y="201" class="c">pgvector</text>
+</svg>
