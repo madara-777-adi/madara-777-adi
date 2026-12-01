@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34d399"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="560" height="230" rx="16"/></clipPath>
+    <style>
+      .t{font:700 20px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#f8fafc}
+      .s{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#94a3b8}
+      .d{font:400 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+      .c{font:600 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#6ee7b7;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="559" height="229" rx="16" fill="#0f172a" stroke="#334155"/>
+  <rect width="560" height="5" fill="url(#g)" clip-path="url(#c)"/>
+  <text x="28" y="46" class="t">Nexus Clip</text>
+  <text x="28" y="68" class="s">Cross-device clipboard platform</text>
+  <text x="28" y="102" class="d">Real-time clipboard sharing across devices with zero signup.</text>
+  <text x="28" y="122" class="d">Guest sessions live 24 hours in Redis and upgrade to a full</text>
+  <text x="28" y="142" class="d">account in one API call. Sync runs over WebSockets and Pub/Sub.</text>
+  <text x="28" y="162" class="d">Uploads hardened against XSS, oversize files, path traversal.</text>
+  <rect x="28" y="184" width="73" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="64.5" y="201" class="c">FastAPI</text>
+  <rect x="109" y="184" width="94" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="156" y="201" class="c">PostgreSQL</text>
+  <rect x="211" y="184" width="59" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="240.5" y="201" class="c">Redis</text>
+  <rect x="278" y="184" width="94" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="325" y="201" class="c">WebSockets</text>
+  <rect x="380" y="184" width="66" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="413" y="201" class="c">Docker</text>
+</svg>
